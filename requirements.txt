@@ -1,3 +1,0 @@
-aiogram>=3.0,<4.0
-aiohttp>=3.8
-uvloop>=0.17; sys_platform != "win32"
